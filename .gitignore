@@ -12,6 +12,7 @@
 
 # testing
 /coverage
+/.jara-inbox/
 
 # next.js
 /.next/
